@@ -1,0 +1,7 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - img "شاشة بداية لعبة جزر المغامرات" [ref=e3]
+    - button "العب" [ref=e6]
+  - button "الإعدادات" [ref=e9]
+  - button "Open Next.js Dev Tools" [ref=e17] [cursor=pointer]
+  - alert [ref=e21]

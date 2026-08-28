@@ -1,0 +1,20 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e6]:
+    - generic [ref=f5e50]: المرحلة 1 من 4
+    - heading "منطقة الألعاب" [level=1] [ref=f5e51]
+    - paragraph [ref=f5e53]: تجزئة المشكلة إلى أجزاء صغيرة
+    - paragraph [ref=f5e54]: تتكوّن هذه المرحلة من 2 مستويات ممتعة في انتظارك!
+    - button "ابدأ المستويات" [active] [ref=f5e55]
+    - button "العودة إلى الخريطة" [ref=f5e56]
+  - button "الإعدادات" [ref=f5e23]
+  - button "خروج" [ref=f5e26]
+  - generic [ref=f5e33] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f5e34]
+    - generic [ref=f5e38]:
+      - button "Open issues overlay" [ref=f5e39]:
+        - generic [ref=f5e40]:
+          - generic [ref=f5e41]: "0"
+          - generic [ref=f5e42]: "1"
+        - generic [ref=f5e43]: Issue
+      - button "Collapse issues badge" [ref=f5e44]
+  - alert [ref=f5e47]

@@ -1,0 +1,29 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e67]:
+    - generic [ref=f4e68]:
+      - generic [ref=f4e69]: Level 1
+      - generic [ref=f4e74]: 0/4
+    - progressbar [ref=f4e77]:
+      - generic [ref=f4e78]:
+        - generic [ref=f4e79]: 1/2
+        - generic [ref=f4e80]: تقدم المغامرة
+    - heading "ترتيب غرفة أحمد" [level=2] [ref=f4e83]
+    - generic [ref=f4e84]: تجزئة المشكلة إلى أجزاء صغيرة
+    - generic [ref=f4e85]: المستوى 1 من 2
+    - paragraph [ref=f4e88]: غرفة أحمد فيها كتب وألعاب، والأرض غير نظيفة! ساعد أحمد في ترتيبها. اسحب الكتب إلى الرف، والألعاب إلى السلة، والممسحة إلى الأرض.
+    - generic [ref=f4e94]:
+      - generic [ref=f4e95]:
+        - generic [ref=f4e102]: الرف
+        - generic [ref=f4e105]: الأرض
+        - generic [ref=f4e107]: سلة الألعاب
+      - generic [ref=f4e111]:
+        - generic [ref=f4e112]: كتاب أحمر
+        - generic [ref=f4e116]: كتاب أزرق
+        - generic [ref=f4e120]: كتاب بنفسجي
+        - generic [ref=f4e124]: كرة
+        - generic [ref=f4e128]: لعبة
+        - generic [ref=f4e132]: ممسحة
+  - button "خروج" [ref=f4e24]
+  - button "الإعدادات" [ref=f4e29]
+  - button "Open Next.js Dev Tools" [ref=f4e38] [cursor=pointer]
+  - alert [ref=f4e42]

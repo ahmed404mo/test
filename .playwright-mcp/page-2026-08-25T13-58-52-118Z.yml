@@ -1,0 +1,34 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e5]:
+    - paragraph [ref=f1e9]: "|"
+    - link "جزيرة الكنز الكبير 1" [ref=f1e13] [cursor=pointer]:
+      - /url: /play/analysis
+      - img "جزيرة الكنز الكبير" [ref=f1e14]
+      - generic [ref=f1e15]: "1"
+    - link "جزيرة المزرعة السعيدة 2" [ref=f1e17] [cursor=pointer]:
+      - /url: /play/classification
+      - img "جزيرة المزرعة السعيدة" [ref=f1e18]
+      - generic [ref=f1e19]: "2"
+    - link "جزيرة السوق الكبير 3" [ref=f1e21] [cursor=pointer]:
+      - /url: /play/comparison
+      - img "جزيرة السوق الكبير" [ref=f1e22]
+      - generic [ref=f1e23]: "3"
+    - link "جزيرة الغابة الخضراء 4" [ref=f1e25] [cursor=pointer]:
+      - /url: /play/sequencing
+      - img "جزيرة الغابة الخضراء" [ref=f1e26]
+      - generic [ref=f1e27]: "4"
+    - link "جزيرة القمر 5" [ref=f1e29] [cursor=pointer]:
+      - /url: /play/evaluation
+      - img "جزيرة القمر" [ref=f1e30]
+      - generic [ref=f1e31]: "5"
+    - link "جزيرة النجوم 6" [ref=f1e33] [cursor=pointer]:
+      - /url: /play/planning
+      - img "جزيرة النجوم" [ref=f1e34]
+      - generic [ref=f1e35]: "6"
+    - link "جزيرة الجليد 7" [ref=f1e37] [cursor=pointer]:
+      - /url: /play/decision
+      - img "جزيرة الجليد" [ref=f1e38]
+      - generic [ref=f1e39]: "7"
+  - button "خروج" [ref=f1e41]
+  - button "الإعدادات" [ref=f1e46]
+  - button "Open Next.js Dev Tools" [ref=f1e55] [cursor=pointer]

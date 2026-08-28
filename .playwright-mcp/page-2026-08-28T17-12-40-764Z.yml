@@ -1,0 +1,9 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e6]:
+    - heading "جزيرة الكنز الكبير" [level=1] [ref=f4e10]
+    - paragraph [ref=f4e14]: هيّا نستخدم عقولنا الذكية لنكتشف كنز الجزيرة!
+    - paragraph [ref=f4e17]: مرحبًا يا بطل! أنا «كوكو» الباندا وسأرافقك في هذه المغامرة. ابدأ بالمستوى الأول لتفتح المستوى الثاني!
+    - button "هيّا بنا!" [ref=f4e22]
+  - button "خروج" [ref=f4e24]
+  - button "الإعدادات" [ref=f4e29]
+  - button "Open Next.js Dev Tools" [ref=f4e38] [cursor=pointer]

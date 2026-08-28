@@ -1,0 +1,8 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - img "شاشة بداية لعبة جزر المغامرات" [ref=e3]
+    - button [ref=e6]
+    - generic [ref=e10]:
+      - button "العب" [ref=e11]
+      - button "الاعدادات" [ref=e16]
+  - alert [ref=e18]

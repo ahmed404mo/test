@@ -1,0 +1,4 @@
+- generic [active] [ref=f1e1]:
+  - button "خروج" [ref=f1e6]
+  - button "الإعدادات" [ref=f1e11]
+  - button "Open Next.js Dev Tools" [ref=f1e20] [cursor=pointer]

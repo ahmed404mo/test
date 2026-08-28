@@ -1,0 +1,16 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e5]:
+    - heading "خريطة الجزر" [level=1] [ref=f4e7]
+    - link [ref=f4e13] [cursor=pointer]:
+      - /url: /play/analysis
+      - img "جزيرة الكنز الكبير" [ref=f4e14]
+    - img "جزيرة المزرعة السعيدة" [ref=f4e17]
+    - img "جزيرة السوق الكبير" [ref=f4e23]
+    - img "جزيرة الغابة الخضراء" [ref=f4e29]
+    - img "جزيرة القمر" [ref=f4e35]
+    - img "جزيرة النجوم" [ref=f4e41]
+    - img "جزيرة الجليد" [ref=f4e47]
+    - paragraph [ref=f4e52]: أكمل كل جزيرة لفتح الجزيرة التالية
+  - button "الإعدادات" [ref=f4e53]
+  - button "خروج" [ref=f4e56]
+  - button "Open Next.js Dev Tools" [ref=f4e64] [cursor=pointer]

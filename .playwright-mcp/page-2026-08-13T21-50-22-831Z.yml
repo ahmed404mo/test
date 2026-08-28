@@ -1,0 +1,36 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e57]:
+    - generic [ref=f5e58]:
+      - generic [ref=f5e59]: منطقة الألعاب
+      - generic [ref=f5e64]: 0/16
+    - progressbar [ref=f5e67]:
+      - generic [ref=f5e68]:
+        - generic [ref=f5e69]: 1/8
+        - generic [ref=f5e70]: تقدم المغامرة
+    - heading "ترتيب غرفة أحمد" [level=2] [ref=f5e73]
+    - generic [ref=f5e74]: المستوى 1 من 2
+    - paragraph [ref=f5e77]: غرفة أحمد فيها كتب وألعاب، والأرض غير نظيفة! ساعد أحمد في ترتيبها. اسحب الكتب إلى الرف، والألعاب إلى السلة، والممسحة إلى الأرض.
+    - generic [ref=f5e83]:
+      - generic [ref=f5e84]:
+        - generic [ref=f5e91]: الرف
+        - generic [ref=f5e94]: الأرض
+        - generic [ref=f5e96]: سلة الألعاب
+      - generic [ref=f5e100]:
+        - generic [ref=f5e101]: كتاب أحمر
+        - generic [ref=f5e105]: كتاب أزرق
+        - generic [ref=f5e109]: كتاب بنفسجي
+        - generic [ref=f5e113]: كرة
+        - generic [ref=f5e117]: لعبة
+        - generic [ref=f5e121]: ممسحة
+  - button "الإعدادات" [ref=f5e23]
+  - button "خروج" [ref=f5e26]
+  - generic [ref=f5e33] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f5e34]
+    - generic [ref=f5e38]:
+      - button "Open issues overlay" [ref=f5e39]:
+        - generic [ref=f5e40]:
+          - generic [ref=f5e41]: "0"
+          - generic [ref=f5e42]: "1"
+        - generic [ref=f5e43]: Issue
+      - button "Collapse issues badge" [ref=f5e44]
+  - alert [ref=f5e47]

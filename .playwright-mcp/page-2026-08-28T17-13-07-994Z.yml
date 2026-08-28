@@ -1,0 +1,19 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e43]:
+    - generic [ref=f4e44]:
+      - heading "جزيرة الكنز الكبير" [level=1] [ref=f4e45]
+      - paragraph [ref=f4e46]: اختر مستوى لتبدأ اللعب
+    - generic [ref=f4e47]:
+      - button "Level 1 ترتيب غرفة أحمد العب الآن" [ref=f4e48]:
+        - generic [ref=f4e49]: Level 1
+        - generic [ref=f4e50]: ترتيب غرفة أحمد
+        - generic [ref=f4e51]: العب الآن
+      - button "Level 2 تجميع البازل أكمل المستوى السابق أولًا" [disabled] [ref=f4e54]:
+        - generic [ref=f4e55]: Level 2
+        - generic [ref=f4e56]: تجميع البازل
+        - generic [ref=f4e57]: أكمل المستوى السابق أولًا
+    - paragraph [ref=f4e62]: اختر مستوى لتلعب! بعد كل امتحان ستظهر درجتك، وعندما تحل المستويين تحصل على النتيجة النهائية.
+  - button "خروج" [ref=f4e24]
+  - button "الإعدادات" [ref=f4e29]
+  - button "Open Next.js Dev Tools" [ref=f4e38] [cursor=pointer]
+  - alert [ref=f4e42]
